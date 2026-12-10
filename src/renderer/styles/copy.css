@@ -1,0 +1,69 @@
+.copy-object-controls {
+  display: grid;
+  gap: 8px;
+  align-items: start;
+  justify-content: start;
+}
+
+.copy-object-primary-row {
+  display: grid;
+  grid-template-columns: minmax(96px, 122px) minmax(96px, 122px) 72px;
+  gap: 8px;
+  align-items: end;
+}
+
+.copy-object-mode-row {
+  display: grid;
+  grid-template-columns: minmax(112px, 132px) auto;
+  gap: 8px;
+  align-items: end;
+  min-width: 0;
+}
+
+.copy-object-name-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 8px;
+  align-items: end;
+}
+
+.copy-object-controls .check-row {
+  min-height: 32px;
+}
+
+.copy-object-mode-row .check-row {
+  flex-wrap: nowrap;
+  align-self: end;
+  padding-bottom: 6px;
+}
+
+.created-results-copy-action {
+  display: grid;
+  grid-template-columns: 120px minmax(0, 1fr);
+  gap: 8px;
+  align-items: center;
+  min-width: 0;
+}
+
+.created-results-copy-action button {
+  height: 32px;
+  padding: 0 10px;
+  color: #fff;
+  background: #007aff;
+  border: 1px solid #007aff;
+  border-radius: 8px;
+  box-shadow: 0 6px 14px rgba(0, 122, 255, 0.18);
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.created-results-copy-action span {
+  min-width: 0;
+  overflow: hidden;
+  color: #667085;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.35;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}

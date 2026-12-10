@@ -1,0 +1,11 @@
+allowBuilds:
+  electron: true
+  electron-winstaller: true
+  esbuild: true
+overrides:
+  app-builder-lib>@electron/get: 4.0.3
+minimumReleaseAgeExclude:
+  - app-builder-lib@26.15.2
+  - dmg-builder@26.15.2
+  - electron-builder-squirrel-windows@26.15.2
+  - electron-builder@26.15.2

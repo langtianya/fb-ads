@@ -1,0 +1,25 @@
+@media (max-width: 1240px) {
+  .cockpit {
+    grid-template-columns: 460px minmax(0, 1fr);
+  }
+
+  .toolbar {
+    flex-direction: column;
+  }
+
+  .metrics {
+    grid-template-columns: repeat(3, minmax(110px, 1fr));
+  }
+
+  .account-summary-row {
+    grid-template-columns: minmax(160px, 0.7fr) minmax(180px, 0.8fr) minmax(0, 1fr);
+  }
+
+  .check-item {
+    grid-template-columns: minmax(0, 1fr) 64px;
+  }
+
+  .check-detail {
+    grid-column: 1 / -1;
+  }
+}

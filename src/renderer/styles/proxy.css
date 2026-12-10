@@ -1,0 +1,94 @@
+.proxy-panel {
+  display: grid;
+  gap: 10px;
+  min-width: 0;
+}
+
+.proxy-top-row {
+  display: grid;
+  grid-template-columns: 120px 60px 15px minmax(0, 1fr);
+  gap: 6px 10px;
+  align-items: end;
+  min-width: 0;
+}
+
+.proxy-top-row .field {
+  width: 120px;
+}
+
+.proxy-top-row .field select,
+.proxy-test-button {
+  height: 32px;
+}
+
+.proxy-test-button {
+  width: 60px;
+  padding: 0;
+  color: #1d1d1f;
+  background: rgba(255, 255, 255, 0.9);
+  border: 1px solid rgba(60, 60, 67, 0.22);
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.proxy-test-button:hover {
+  border-color: rgba(0, 122, 255, 0.44);
+}
+
+.proxy-latency-dot {
+  width: 15px;
+  height: 15px;
+  border-radius: 999px;
+  background: #c7c7cc;
+  justify-self: center;
+  align-self: end;
+  margin-bottom: 6px;
+}
+
+.proxy-latency-dot.good {
+  background: #34c759;
+}
+
+.proxy-latency-dot.normal {
+  background: #ffcc00;
+}
+
+.proxy-latency-dot.poor {
+  background: #ff3b30;
+}
+
+.proxy-latency-dot.testing {
+  background: #007aff;
+}
+
+.proxy-latency-text {
+  min-width: 0;
+  overflow: hidden;
+  color: #1d1d1f;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.25;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.proxy-latency-text-row {
+  grid-column: 1 / -1;
+}
+
+.proxy-grid {
+  display: grid;
+  grid-template-columns: minmax(220px, 1fr) 96px;
+  gap: 10px 18px;
+  align-items: end;
+  min-width: 0;
+}
+
+.proxy-grid .field {
+  min-width: 0;
+}
+
+.proxy-grid .field input {
+  height: 32px;
+}

@@ -1,0 +1,437 @@
+{
+  "schemaVersion": 1,
+  "reviewed": "2026-10-13",
+  "scope": "repository documentation; excludes dependencies, build output, temporary files and business spreadsheets",
+  "documents": [
+    {
+      "path": "docs/多用户授权最小实现方案.md",
+      "title": "多用户授权最小实现方案",
+      "purpose": "操作号分组、多授权保存与重复提示的最小改动方案；待实现",
+      "status": "current",
+      "reviewed": "2026-10-17"
+    },
+    {
+      "path": ".memory/meta-api-errors/INDEX.md",
+      "title": "Meta API 错误索引",
+      "purpose": "按错误定位历史证据",
+      "status": "current",
+      "reviewed": "2026-10-13"
+    },
+    {
+      "path": ".memory/meta-api-errors/META-10-PAGE-POST-READ.md",
+      "title": "META-10-PAGE-POST-READ：读取源 Page 帖子缺少权限",
+      "purpose": "历史故障证据与诊断线索",
+      "status": "historical",
+      "reviewed": "2026-10-13"
+    },
+    {
+      "path": ".memory/meta-api-errors/META-100-1443051.md",
+      "title": "非原帖视频封面字段冲突",
+      "purpose": "历史故障证据与诊断线索",
+      "status": "historical",
+      "reviewed": "2026-10-13"
+    },
+    {
+      "path": ".memory/meta-api-errors/META-100-1487411.md",
+      "title": "META-100-1487411：目标账户图片上传被判定为不支持的文件类型",
+      "purpose": "历史故障证据与诊断线索",
+      "status": "historical",
+      "reviewed": "2026-10-13"
+    },
+    {
+      "path": ".memory/meta-api-errors/META-100-1885183.md",
+      "title": "META-100-1885183：开发模式 App 无法创建广告创意帖",
+      "purpose": "历史故障证据与诊断线索",
+      "status": "historical",
+      "reviewed": "2026-10-13"
+    },
+    {
+      "path": ".memory/meta-api-errors/META-100-2061015.md",
+      "title": "META-100-2061015：Flexible 广告缺少基础 Creative 链接",
+      "purpose": "历史故障证据与诊断线索",
+      "status": "historical",
+      "reviewed": "2026-10-13"
+    },
+    {
+      "path": ".memory/meta-api-errors/META-100-2490392.md",
+      "title": "META-100-2490392：Instagram 探索首页缺少依赖版位",
+      "purpose": "历史故障证据与诊断线索",
+      "status": "historical",
+      "reviewed": "2026-10-13"
+    },
+    {
+      "path": ".memory/meta-api-errors/META-100-2490487.md",
+      "title": "META-100-2490487：创建 Ad Set 时遗漏源竞价策略",
+      "purpose": "历史故障证据与诊断线索",
+      "status": "historical",
+      "reviewed": "2026-10-13"
+    },
+    {
+      "path": ".memory/meta-api-errors/META-100-2490497.md",
+      "title": "META-100-2490497：没有可用的广告帖子来源",
+      "purpose": "历史故障证据与诊断线索",
+      "status": "historical",
+      "reviewed": "2026-10-13"
+    },
+    {
+      "path": ".memory/meta-api-errors/META-100-3858504.md",
+      "title": "创建 Creative 不再接受 standard_enhancements",
+      "purpose": "历史故障证据与诊断线索",
+      "status": "historical",
+      "reviewed": "2026-10-13"
+    },
+    {
+      "path": ".memory/meta-api-errors/META-100-4834011.md",
+      "title": "META-100-4834011：广告组预算 Campaign 缺少预算共享开关",
+      "purpose": "历史故障证据与诊断线索",
+      "status": "historical",
+      "reviewed": "2026-10-13"
+    },
+    {
+      "path": ".memory/meta-api-errors/META-100-PAGE-TASKS-FIELD.md",
+      "title": "META-100-PAGE-TASKS-FIELD：在 Page 节点直接读取 `tasks` 字段",
+      "purpose": "历史故障证据与诊断线索",
+      "status": "historical",
+      "reviewed": "2026-10-13"
+    },
+    {
+      "path": ".memory/meta-api-errors/META-17-2446079.md",
+      "title": "META-17-2446079：广告账户调用过多",
+      "purpose": "历史故障证据与诊断线索",
+      "status": "historical",
+      "reviewed": "2026-10-13"
+    },
+    {
+      "path": ".memory/meta-api-errors/META-190-463.md",
+      "title": "META-190-463：Access Token 已过期",
+      "purpose": "历史故障证据与诊断线索",
+      "status": "historical",
+      "reviewed": "2026-10-13"
+    },
+    {
+      "path": ".memory/meta-api-errors/META-ADS-MANAGER-DELETED-CACHE.md",
+      "title": "META-ADS-MANAGER-DELETED-CACHE：已删除对象短暂出现",
+      "purpose": "历史故障证据与诊断线索",
+      "status": "historical",
+      "reviewed": "2026-10-13"
+    },
+    {
+      "path": ".memory/meta-api-errors/META-COPY-RESPONSE-NO-ID.md",
+      "title": "META-COPY-RESPONSE-NO-ID：复制成功但未识别新对象 ID",
+      "purpose": "历史故障证据与诊断线索",
+      "status": "historical",
+      "reviewed": "2026-10-13"
+    },
+    {
+      "path": ".memory/meta-api-errors/META-CREATE-AD-ENHANCEMENT-UI-MISMATCH.md",
+      "title": "API 增强报名状态与后台开关不一致",
+      "purpose": "历史故障证据与诊断线索",
+      "status": "historical",
+      "reviewed": "2026-10-13"
+    },
+    {
+      "path": ".memory/meta-api-errors/META-CREATE-AD-TARGETING-ID-LOST.md",
+      "title": "API 创建细分定位在文本编辑后丢失 ID",
+      "purpose": "历史故障证据与诊断线索",
+      "status": "historical",
+      "reviewed": "2026-10-13"
+    },
+    {
+      "path": ".memory/meta-api-errors/META-OAUTH-WORKER-STALE-REQUIRED-SCOPES.md",
+      "title": "META-OAUTH-WORKER-STALE-REQUIRED-SCOPES：线上 Worker 仍校验旧权限",
+      "purpose": "历史故障证据与诊断线索",
+      "status": "historical",
+      "reviewed": "2026-10-13"
+    },
+    {
+      "path": ".memory/meta-api-errors/META-RULE-UNSUPPORTED-FILTER.md",
+      "title": "META-RULE-UNSUPPORTED-FILTER：自动规则过滤字段不受支持",
+      "purpose": "历史故障证据与诊断线索",
+      "status": "historical",
+      "reviewed": "2026-10-13"
+    },
+    {
+      "path": ".memory/README.md",
+      "title": "项目记忆入口",
+      "purpose": "渐进式检索入口",
+      "status": "entry",
+      "reviewed": "2026-10-13"
+    },
+    {
+      "path": "AGENTS.md",
+      "title": "项目 AI 指引",
+      "purpose": "项目约束与修改规则",
+      "status": "entry",
+      "reviewed": "2026-10-13"
+    },
+    {
+      "path": "CLAUDE.md",
+      "title": "Claude 项目入口",
+      "purpose": "Claude 导航入口",
+      "status": "entry",
+      "reviewed": "2026-10-13"
+    },
+    {
+      "path": "docs/测试指南.md",
+      "title": "测试指南",
+      "purpose": "验证命令和回归范围",
+      "status": "current",
+      "reviewed": "2026-10-13"
+    },
+    {
+      "path": "docs/开发者快速入门.md",
+      "title": "开发者快速入门",
+      "purpose": "开发、构建和内部调试",
+      "status": "current",
+      "reviewed": "2026-10-13"
+    },
+    {
+      "path": "docs/文档清单.md",
+      "title": "文档清单",
+      "purpose": "逐文件用途、状态和删除记录",
+      "status": "current",
+      "reviewed": "2026-10-13"
+    },
+    {
+      "path": "docs/文档维护规范.md",
+      "title": "文档维护规范",
+      "purpose": "文档格式及维护流程",
+      "status": "current",
+      "reviewed": "2026-10-13"
+    },
+    {
+      "path": "docs/用户使用文档.md",
+      "title": "用户手册",
+      "purpose": "当前界面操作",
+      "status": "current",
+      "reviewed": "2026-10-13"
+    },
+    {
+      "path": "docs/DEPENDENCY_COMPATIBILITY.md",
+      "title": "依赖兼容性",
+      "purpose": "运行时依赖约束",
+      "status": "current",
+      "reviewed": "2026-10-13"
+    },
+    {
+      "path": "docs/DESIGN.md",
+      "title": "Facebook广告自动化设计规范",
+      "purpose": "UI 规范、业务字段和数据流",
+      "status": "current",
+      "reviewed": "2026-10-13"
+    },
+    {
+      "path": "docs/document-inventory.json",
+      "title": "机器可读清单",
+      "purpose": "文档路径与状态的结构化索引",
+      "status": "current",
+      "reviewed": "2026-10-13"
+    },
+    {
+      "path": "docs/META_ACCESS_TOKEN_GUIDE.md",
+      "title": "Facebook 授权与 Token",
+      "purpose": "授权配置、排障和待办",
+      "status": "current",
+      "reviewed": "2026-10-13"
+    },
+    {
+      "path": "docs/Meta广告复制API使用指南.md",
+      "title": "Meta API 复制与直接创建指南",
+      "purpose": "请求链路与已知限制",
+      "status": "current",
+      "reviewed": "2026-10-13"
+    },
+    {
+      "path": "docs/Meta应用审核/Meta开发账号到应用上线完整流程.md",
+      "title": "Meta 开发账号、应用创建、审核与上线完整流程",
+      "purpose": "历史权限审核与录屏证据",
+      "status": "historical",
+      "reviewed": "2026-10-13"
+    },
+    {
+      "path": "docs/Meta应用审核/Meta审核_ads_management_重新录屏与提交指南_2026-08-29.md",
+      "title": "Meta 审核：`ads_management` 录屏与重新提交指南",
+      "purpose": "历史权限审核与录屏证据",
+      "status": "historical",
+      "reviewed": "2026-10-13"
+    },
+    {
+      "path": "docs/Meta应用审核/Meta审核_Business_Asset_User_Profile_Access_处理指南_2026-07-18.md",
+      "title": "Meta 审核：业务资产用户资料访问权限处理指南",
+      "purpose": "历史权限审核与录屏证据",
+      "status": "historical",
+      "reviewed": "2026-10-13"
+    },
+    {
+      "path": "docs/Meta应用审核/Meta审核_business_management_独立录屏与提交指南_2026-07-18.md",
+      "title": "Meta 审核：business_management 重新提交与录屏指南",
+      "purpose": "历史权限审核与录屏证据",
+      "status": "historical",
+      "reviewed": "2026-10-13"
+    },
+    {
+      "path": "docs/Meta应用审核/Meta审核_Marketing_API_Access_Tier_重新提交指南_2026-07-18.md",
+      "title": "Meta 审核：Marketing API Access Tier 重新提交指南",
+      "purpose": "历史权限审核与录屏证据",
+      "status": "historical",
+      "reviewed": "2026-10-13"
+    },
+    {
+      "path": "docs/Meta应用审核/Meta审核_pages_read_engagement_处理指南_2026-07-18.md",
+      "title": "Meta 审核：pages_read_engagement 独立录屏与提交指南",
+      "purpose": "历史权限审核与录屏证据",
+      "status": "historical",
+      "reviewed": "2026-10-13"
+    },
+    {
+      "path": "docs/Meta应用审核/Meta审核_pages_show_list_独立录屏与提交指南_2026-07-18.md",
+      "title": "Meta 审核：pages_show_list 独立录屏与提交指南",
+      "purpose": "历史权限审核与录屏证据",
+      "status": "historical",
+      "reviewed": "2026-10-13"
+    },
+    {
+      "path": "docs/Meta应用审核/Meta应用上线审核清单.md",
+      "title": "Meta 应用上线审核清单",
+      "purpose": "历史权限审核与录屏证据",
+      "status": "historical",
+      "reviewed": "2026-10-13"
+    },
+    {
+      "path": "docs/Meta应用审核/README.md",
+      "title": "Meta 审核材料",
+      "purpose": "审核准备和历史材料导航",
+      "status": "current",
+      "reviewed": "2026-10-13"
+    },
+    {
+      "path": "docs/README.md",
+      "title": "文档目录",
+      "purpose": "按任务查找文档",
+      "status": "current",
+      "reviewed": "2026-10-13"
+    },
+    {
+      "path": "docs/Windows桌面端认证使用说明.md",
+      "title": "Windows 打包与 Meta 授权边界",
+      "purpose": "Windows 包身份和授权边界",
+      "status": "current",
+      "reviewed": "2026-10-13"
+    },
+    {
+      "path": "HANDOFF.md",
+      "title": "项目交接入口",
+      "purpose": "接手维护导航",
+      "status": "entry",
+      "reviewed": "2026-10-13"
+    },
+    {
+      "path": "README.en.md",
+      "title": "Facebook Ads Automation",
+      "purpose": "英文项目简介",
+      "status": "current",
+      "reviewed": "2026-10-13"
+    },
+    {
+      "path": "README.md",
+      "title": "Facebook广告自动化",
+      "purpose": "中文项目简介",
+      "status": "current",
+      "reviewed": "2026-10-13"
+    },
+    {
+      "path": "workers/data-deletion.html",
+      "title": "Facebook广告自动化用户数据删除说明",
+      "purpose": "数据删除说明源码",
+      "status": "public-source",
+      "reviewed": "2026-10-13"
+    },
+    {
+      "path": "workers/index.html",
+      "title": "Meta Advertising Management Desktop Tool - 衢州欢沐贸易有限公司",
+      "purpose": "公开产品与公司说明源码",
+      "status": "public-source",
+      "reviewed": "2026-10-13"
+    },
+    {
+      "path": "workers/privacy-zh.html",
+      "title": "Facebook广告自动化隐私政策",
+      "purpose": "中文隐私政策源码",
+      "status": "public-source",
+      "reviewed": "2026-10-13"
+    },
+    {
+      "path": "workers/privacy.html",
+      "title": "Facebook Ads Automation Privacy Policy",
+      "purpose": "英文隐私政策源码",
+      "status": "public-source",
+      "reviewed": "2026-10-13"
+    },
+    {
+      "path": "docs/Facebook主页访问广告API创建失败问题总结.md",
+      "title": "Facebook 主页访问广告 API 创建失败问题总结",
+      "purpose": "手工创建与 API 资格拒绝的独立总结、结论边界和后续处理",
+      "status": "current",
+      "reviewed": "2026-10-14"
+    },
+    {
+      "path": ".memory/meta-api-errors/META-100-2016153.md",
+      "title": "META-100-2016153",
+      "purpose": "主页访问广告资格拒绝的脱敏证据",
+      "status": "historical",
+      "reviewed": "2026-10-14"
+    }
+  ],
+  "removed": [
+    {
+      "path": "docs/TODO-facebook-token-lifecycle.md",
+      "reason": "与授权说明重复，待办已合并",
+      "replacement": "docs/META_ACCESS_TOKEN_GUIDE.md"
+    },
+    {
+      "path": ".memory/meta-api-errors/META-CREATE-AD-CAMPAIGN-BID-NOT-READ.md",
+      "reason": "只描述已移除的源广告识别/迁移流程",
+      "replacement": "docs/Meta广告复制API使用指南.md"
+    },
+    {
+      "path": ".memory/meta-api-errors/META-CREATE-AD-EMPTY-PIXEL-BACKFILL.md",
+      "reason": "只描述已移除的源广告识别/迁移流程",
+      "replacement": "docs/Meta广告复制API使用指南.md"
+    },
+    {
+      "path": ".memory/meta-api-errors/META-CREATE-AD-ENGAGEMENT-UNSUPPORTED.md",
+      "reason": "只描述已移除的源广告识别/迁移流程",
+      "replacement": "docs/Meta广告复制API使用指南.md"
+    },
+    {
+      "path": ".memory/meta-api-errors/META-CREATE-AD-FLEXIBLE-MATERIAL-NOT-RECOGNIZED.md",
+      "reason": "只描述已移除的源广告识别/迁移流程",
+      "replacement": "docs/Meta广告复制API使用指南.md"
+    },
+    {
+      "path": ".memory/meta-api-errors/META-CREATE-AD-PLACEMENT-MATERIAL-NOT-BACKFILLED.md",
+      "reason": "只描述已移除的源广告识别/迁移流程",
+      "replacement": "docs/Meta广告复制API使用指南.md"
+    },
+    {
+      "path": ".memory/meta-api-errors/META-CREATE-AD-SINGLE-IMAGE-UNSUPPORTED.md",
+      "reason": "只描述已移除的源广告识别/迁移流程",
+      "replacement": "docs/Meta广告复制API使用指南.md"
+    },
+    {
+      "path": ".memory/meta-api-errors/META-CREATE-AD-TARGETING-NOT-BACKFILLED.md",
+      "reason": "只描述已移除的源广告识别/迁移流程",
+      "replacement": "docs/Meta广告复制API使用指南.md"
+    },
+    {
+      "path": ".memory/meta-api-errors/META-CREATE-AD-VIDEO-UNSUPPORTED.md",
+      "reason": "只描述已移除的源广告识别/迁移流程",
+      "replacement": "docs/Meta广告复制API使用指南.md"
+    },
+    {
+      "path": "docs/Meta应用审核/Meta审核_ads_read_独立录屏与提交指南_2026-07-18.md",
+      "reason": "该文档已明确停用旧录屏，但仍保留可误复制的提交话术",
+      "replacement": "docs/Meta应用审核/README.md"
+    }
+  ]
+}

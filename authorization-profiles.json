@@ -1,0 +1,25 @@
+{
+  "selectedId": "c5ffd949-7688-4c71-87a0-f997dfd9ff71",
+  "profiles": [
+    {
+      "id": "5e185640-b02c-4970-915d-2319a5e53867",
+      "bmId": "",
+      "displayName": "Mike Lafleur",
+      "authorizationMode": "facebook-server",
+      "accessToken": "EAAWEEH3iM1IBS1axeZB9eo5TMoRPBZBKr7QTsX17D94hJCxe2JCNA67B1SJOtEZCEWBAS99oUZBlvGZB6O2V1vIO2d3eRmNV74ZAYBlqHCRNwZAeUHeFhDil5lZAtQ3ZAr8II0ZCwWwZAhJTCl8ty6twSItt2a7zBFK5ZBiIe8hIblPChgsEQtZBOw4dNegCkPv9xVk0S",
+      "accessTokenExpiresAt": "",
+      "facebookUserId": "1096865976669370",
+      "facebookUserName": "Mike Lafleur"
+    },
+    {
+      "id": "c5ffd949-7688-4c71-87a0-f997dfd9ff71",
+      "bmId": "",
+      "displayName": "Lindsey Gray",
+      "authorizationMode": "facebook-server",
+      "accessToken": "EAAWEEH3iM1IBS6dGzF4VUIuR3TZCMngmWNgkZBVmbZA1uyoC9L9Pf38ZApx53Bb52p6qxIrZCh9oJ6twzYIcqRkJwhgAyDAeG4FQ51yz0inc4E2eHGY9e0ToOXeWWRf3wqWdnsmGKK8hDgfGhEWeZC78kfJWhr0VlSWplrmOMRSxPKb4ifmlNQwe7BsniX",
+      "accessTokenExpiresAt": "",
+      "facebookUserId": "39134692956178736",
+      "facebookUserName": "Lindsey Gray"
+    }
+  ]
+}

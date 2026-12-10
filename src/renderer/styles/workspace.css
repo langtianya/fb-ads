@@ -1,0 +1,264 @@
+.workspace {
+  min-width: 0;
+  min-height: 0;
+  display: grid;
+  grid-template-rows: auto auto minmax(0, 1fr);
+  padding: 12px;
+  overflow: hidden;
+}
+
+.toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.tabs {
+  display: flex;
+  gap: 2px;
+  padding: 2px;
+  border-radius: 10px;
+  background: rgba(232, 234, 238, 0.72);
+  border: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+.tabs button {
+  height: 30px;
+  min-width: 60px;
+  padding: 0 10px;
+  border: 0;
+  border-radius: 8px;
+  color: #6e6e73;
+  background: transparent;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.tabs button.active {
+  color: #1d1d1f;
+  background: rgba(255, 255, 255, 0.96);
+  box-shadow:
+    0 1px 2px rgba(0, 0, 0, 0.08),
+    0 1px 0 rgba(255, 255, 255, 0.9) inset;
+}
+
+.toolbar-actions {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+}
+
+.toolbar-actions button {
+  height: 32px;
+  min-width: 58px;
+  padding: 0 10px;
+  color: #1d1d1f;
+  background: rgba(255, 255, 255, 0.94);
+  border: 1px solid rgba(60, 60, 67, 0.18);
+  border-radius: 8px;
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.8) inset;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.toolbar-actions button.primary {
+  min-width: 56px;
+  color: #fff;
+  background: #007aff;
+  border-color: #007aff;
+  box-shadow: 0 6px 14px rgba(0, 122, 255, 0.22);
+}
+
+.toolbar-actions button.danger {
+  min-width: 56px;
+  color: #ff3b30;
+  border-color: rgba(255, 59, 48, 0.24);
+  background: rgba(255, 59, 48, 0.08);
+}
+
+.metrics {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.metric {
+  padding: 10px 12px;
+  border: 1px solid rgba(0, 0, 0, 0.07);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.72);
+}
+
+.metric span {
+  display: block;
+  color: #6e6e73;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.metric strong {
+  display: block;
+  margin-top: 4px;
+  color: #1d1d1f;
+  font-size: 24px;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+
+.metric.success strong {
+  color: #34c759;
+}
+
+.metric.warning strong {
+  color: #ff9f0a;
+}
+
+.metric.danger strong {
+  color: #ff3b30;
+}
+
+.panel {
+  min-width: 0;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.workspace-content-panel {
+  display: grid;
+  grid-template-rows: minmax(0, 1fr);
+}
+
+.workspace-content-body {
+  min-width: 0;
+  min-height: 0;
+  overflow: auto;
+}
+
+.account-overview-body {
+  display: grid;
+  grid-template-rows: minmax(0, 1fr);
+  overflow: hidden;
+}
+
+.table-panel,
+.scroll-panel {
+  overflow: auto;
+}
+
+table {
+  width: 100%;
+  min-width: 880px;
+  border-collapse: collapse;
+}
+
+thead th {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  height: 36px;
+  color: #6e6e73;
+  background: #f4f5f7;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+  font-size: 12px;
+  font-weight: 700;
+  text-align: left;
+  white-space: nowrap;
+}
+
+td,
+th {
+  padding: 8px 10px;
+}
+
+tbody td {
+  color: #1d1d1f;
+  background: rgba(255, 255, 255, 0.96);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.055);
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+tbody tr:hover td {
+  background: #eef6ff;
+}
+
+.log-panel {
+  overflow: auto;
+  padding: 12px;
+  color: #d7dde8;
+  background: rgba(34, 37, 43, 0.92);
+  border-color: rgba(255, 255, 255, 0.08);
+  font-family: "SF Mono", "Cascadia Code", Consolas, monospace;
+}
+
+.log-line {
+  display: grid;
+  grid-template-columns: 88px 70px minmax(0, 1fr);
+  gap: 8px;
+  align-items: baseline;
+  padding: 4px 0;
+  font-size: 12px;
+}
+
+.log-line span {
+  color: #a0aec0;
+}
+
+.log-line strong {
+  color: #8e8e93;
+  text-transform: uppercase;
+}
+
+.log-line p {
+  margin: 0;
+  min-width: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.log-line p.multiline {
+  overflow: visible;
+  white-space: pre-wrap;
+  text-overflow: clip;
+  line-height: 1.6;
+}
+
+.log-line.success strong {
+  color: #34c759;
+}
+
+.log-line.warning strong {
+  color: #ff9f0a;
+}
+
+.log-line.error strong {
+  color: #ff3b30;
+}
+
+.empty-state {
+  display: grid;
+  place-items: center;
+  color: #8e8e93;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.error-list {
+  margin: 0;
+  padding: 14px 18px;
+  color: #ff3b30;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.warning-list {
+  margin: 0;
+  padding: 14px 18px;
+  color: #9a6700;
+  font-size: 13px;
+  line-height: 1.8;
+}

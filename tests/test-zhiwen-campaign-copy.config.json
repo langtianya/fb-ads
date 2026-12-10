@@ -1,0 +1,44 @@
+{
+  "name": "zhiwen-campaign-copy-paused-2026-07-22",
+  "mode": "dry-run",
+  "operation": {
+    "type": "duplicate_campaign",
+    "sourceType": "campaign",
+    "sourceCampaignId": "120249426802290092",
+    "selectedCampaignIds": [
+      "120249426802290092"
+    ],
+    "copyCount": 1,
+    "initialStatus": "PAUSED",
+    "publish": false,
+    "createRules": false
+  },
+  "browser": {
+    "provider": "zhiwen",
+    "profileId": "2068608751060201472",
+    "apiAddress": "http://127.0.0.1",
+    "apiPort": 55555,
+    "host": "http://127.0.0.1",
+    "port": 55555,
+    "appId": "",
+    "appSecret": ""
+  },
+  "account": {
+    "id": "act_1011174294820653",
+    "numericId": "1011174294820653"
+  },
+  "budget": {
+    "amount": 1,
+    "currency": "USD"
+  },
+  "delivery": {
+    "country": "US",
+    "timezone": "America/Los_Angeles",
+    "startTime": "2026-07-22T16:33"
+  },
+  "assumptions": {
+    "publishFalseMeansDoNotCreateRealCampaign": true,
+    "scheduleNumbersFollowUserLabelOrder": true,
+    "existingAutomationPublishesWhenExecuted": true
+  }
+}

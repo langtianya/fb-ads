@@ -1,0 +1,442 @@
+.account-picker {
+  display: grid;
+  gap: 7px;
+  padding: 9px;
+  border: 1px solid rgba(60, 60, 67, 0.12);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.56);
+}
+
+.account-picker-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.account-picker-head > span,
+.account-picker-foot {
+  color: #48484a;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.account-picker-head div {
+  display: flex;
+  gap: 6px;
+  flex-wrap: nowrap;
+}
+
+.account-picker button {
+  height: 28px;
+  padding: 0 9px;
+  color: #007aff;
+  background: rgba(0, 122, 255, 0.08);
+  border: 1px solid rgba(0, 122, 255, 0.18);
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.account-picker button:hover:not(:disabled) {
+  background: rgba(0, 122, 255, 0.14);
+  border-color: rgba(0, 122, 255, 0.34);
+}
+
+.account-picker button.selected {
+  color: #fff;
+  background: #007aff;
+  border-color: #007aff;
+}
+
+.account-picker button.selected:hover:not(:disabled) {
+  background: #006ee6;
+  border-color: #006ee6;
+}
+
+.account-picker button:focus-visible,
+.manual-add-row input:focus-visible {
+  outline: none;
+  border-color: #007aff;
+  box-shadow: 0 0 0 3px rgba(0, 122, 255, 0.14);
+}
+
+.create-ad-api-account-fields {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 8px;
+  min-width: 0;
+}
+
+.create-ad-api-account-fields .field {
+  min-width: 0;
+}
+
+.manual-add-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 54px;
+  gap: 6px;
+  align-items: end;
+  min-width: 0;
+}
+
+.manual-add-row input {
+  width: 100%;
+  min-width: 0;
+  height: 30px;
+  padding: 0 8px;
+  color: #1d1d1f;
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid rgba(60, 60, 67, 0.16);
+  border-radius: 6px;
+  font-size: 12px;
+}
+
+.manual-add-row button {
+  height: 30px;
+  padding: 0 9px;
+  color: #007aff;
+  background: rgba(0, 122, 255, 0.08);
+  border: 1px solid rgba(0, 122, 255, 0.18);
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+
+
+
+
+.account-list {
+  display: grid;
+  gap: 4px;
+  max-height: 140px;
+  overflow: auto;
+}
+
+.account-option {
+  display: grid;
+  grid-template-columns: 18px minmax(0, 1fr);
+  gap: 7px;
+  align-items: center;
+  min-height: 28px;
+  padding: 4px 6px;
+  color: #1d1d1f;
+  background: rgba(255, 255, 255, 0.72);
+  border: 1px solid rgba(60, 60, 67, 0.08);
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.account-option span {
+  min-width: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.source-map {
+  display: grid;
+  gap: 8px;
+}
+
+.source-map-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.source-map-toolbar > span {
+  color: #48484a;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.source-map-toolbar button {
+  height: 28px;
+  padding: 0 9px;
+  color: #007aff;
+  background: rgba(0, 122, 255, 0.08);
+  border: 1px solid rgba(0, 122, 255, 0.18);
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.source-map-row,
+.source-map-empty {
+  display: grid;
+  gap: 8px;
+  padding: 9px;
+  border: 1px solid rgba(60, 60, 67, 0.1);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.58);
+}
+
+.source-map-empty {
+  color: #86868b;
+  font-size: 12px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.source-map-account {
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+}
+
+.source-map-account span,
+.source-map-account small {
+  min-width: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.source-map-account span {
+  color: #1d1d1f;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.source-map-account small {
+  color: #6e6e73;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.source-map-fields {
+  align-items: end;
+}
+
+.source-map-count {
+  min-width: 0;
+  overflow: hidden;
+  color: #86868b;
+  font-size: 11px;
+  font-weight: 600;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.manual-add-error {
+  grid-column: 1 / -1;
+  color: #ff3b30;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.account-summary-panel {
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr);
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.account-summary-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 9px 12px;
+  border-bottom: 1px solid rgba(60, 60, 67, 0.1);
+}
+
+.account-summary-head h2 {
+  margin: 0;
+  color: #1d1d1f;
+  font-size: 13px;
+  line-height: 1.2;
+}
+
+.account-summary-head span {
+  color: #6e6e73;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.account-summary-list {
+  min-height: 0;
+  overflow: auto;
+}
+
+.account-summary-row {
+  display: grid;
+  grid-template-columns: minmax(180px, 0.75fr) minmax(210px, 0.8fr) minmax(300px, 1.45fr);
+  gap: 12px;
+  align-items: start;
+  padding: 10px 12px;
+  border-bottom: 1px solid rgba(60, 60, 67, 0.08);
+}
+
+.account-summary-row:last-child {
+  border-bottom: 0;
+}
+
+.account-summary-row.selected {
+  background: rgba(0, 122, 255, 0.06);
+}
+
+.account-summary-main,
+.account-summary-objects {
+  min-width: 0;
+}
+
+.account-summary-main strong,
+.account-summary-main small {
+  display: block;
+  min-width: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.account-summary-main strong {
+  color: #1d1d1f;
+  font-size: 13px;
+  line-height: 1.25;
+}
+
+.account-summary-main small {
+  margin-top: 3px;
+  color: #6e6e73;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.account-summary-meta {
+  display: flex;
+  min-height: 20px;
+  align-items: center;
+  gap: 6px;
+  margin-top: 6px;
+}
+
+.account-summary-selection,
+.account-summary-load-status {
+  display: inline-flex;
+  padding: 2px 7px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.account-summary-selection {
+  color: #007aff;
+  background: rgba(0, 122, 255, 0.1);
+}
+
+.account-summary-load-status.pending {
+  color: #6e6e73;
+  background: rgba(60, 60, 67, 0.07);
+}
+
+.account-summary-load-status.loading {
+  color: #b25000;
+  background: rgba(255, 159, 10, 0.12);
+}
+
+.account-summary-load-status.loaded {
+  color: #248a3d;
+  background: rgba(52, 199, 89, 0.11);
+}
+
+.account-summary-counts {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(62px, 1fr));
+  gap: 6px;
+}
+
+.account-summary-counts > span {
+  min-width: 0;
+  padding: 7px 8px;
+  color: #6e6e73;
+  background: rgba(255, 255, 255, 0.86);
+  border: 1px solid rgba(60, 60, 67, 0.08);
+  border-radius: 8px;
+  font-size: 11px;
+  font-weight: 800;
+  text-align: center;
+}
+
+.account-summary-counts strong {
+  display: block;
+  margin-top: 2px;
+  color: #1d1d1f;
+  font-size: 18px;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+
+.account-summary-counts strong.pending {
+  color: #aeaeb2;
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.account-summary-objects {
+  display: grid;
+  gap: 4px;
+}
+
+.account-summary-objects p {
+  display: grid;
+  grid-template-columns: 66px minmax(0, 1fr);
+  gap: 8px;
+  margin: 0;
+  color: #48484a;
+  font-size: 12px;
+  line-height: 1.35;
+}
+
+.account-summary-objects strong {
+  color: #6e6e73;
+}
+
+.account-summary-objects span {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.account-summary-empty {
+  display: grid;
+  align-content: center;
+  min-width: 0;
+  min-height: 62px;
+  padding: 9px 11px;
+  color: #6e6e73;
+  background: rgba(60, 60, 67, 0.035);
+  border: 1px dashed rgba(60, 60, 67, 0.16);
+  border-radius: 8px;
+}
+
+.account-summary-empty strong {
+  color: #48484a;
+  font-size: 12px;
+}
+
+.account-summary-empty span {
+  margin-top: 3px;
+  font-size: 11px;
+  line-height: 1.35;
+}
+
+.account-summary-empty.loading {
+  background: rgba(0, 122, 255, 0.04);
+  border-color: rgba(0, 122, 255, 0.22);
+}
+
+@keyframes account-summary-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}

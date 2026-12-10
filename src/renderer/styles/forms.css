@@ -1,0 +1,228 @@
+.form-section {
+  margin-bottom: 12px;
+  padding: 12px;
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  border-radius: 8px;
+  background: rgba(247, 248, 251, 0.72);
+}
+
+.form-section h2 {
+  margin: 0 0 10px;
+  color: #007aff;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.form-section-heading {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.form-section-heading h2 {
+  margin: 0;
+}
+
+.section-body {
+  display: grid;
+  gap: 8px;
+}
+
+.two-col {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 8px;
+}
+
+.budget-schedule-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  align-items: end;
+}
+
+.budget-schedule-grid .field {
+  min-width: 0;
+}
+
+.budget-schedule-budget,
+.budget-schedule-start {
+  display: grid;
+  grid-column: 1 / -1;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  min-width: 0;
+}
+
+.profile-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 64px;
+  gap: 8px;
+  align-items: end;
+}
+
+.profile-save {
+  height: 32px;
+  color: #007aff;
+  background: rgba(0, 122, 255, 0.08);
+  border: 1px solid rgba(0, 122, 255, 0.2);
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.profile-save:hover {
+  background: rgba(0, 122, 255, 0.14);
+}
+
+.section-note {
+  margin: 0;
+  color: #667085;
+  font-size: 12px;
+  line-height: 1.55;
+}
+
+.field {
+  display: grid;
+  gap: 5px;
+  min-width: 0;
+}
+
+.field > span {
+  color: #48484a;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.field input,
+.field select,
+.field textarea {
+  width: 100%;
+  min-width: 0;
+  color: #1d1d1f;
+  background: rgba(255, 255, 255, 0.9);
+  border: 1px solid rgba(60, 60, 67, 0.18);
+  border-radius: 8px;
+  outline: none;
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.72) inset;
+}
+
+.field input,
+.field select {
+  height: 32px;
+  padding: 0 10px;
+}
+
+.field textarea {
+  height: 68px;
+  resize: vertical;
+  padding: 8px 10px;
+  font-family: "SF Mono", "Cascadia Code", Consolas, monospace;
+  font-size: 12px;
+}
+
+.field input:hover,
+.field select:hover,
+.field textarea:hover {
+  border-color: rgba(0, 122, 255, 0.44);
+}
+
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+  border-color: #007aff;
+  box-shadow: 0 0 0 3px rgba(0, 122, 255, 0.14);
+}
+
+.primary-action-button {
+  height: 32px;
+  padding: 0 14px;
+  color: #fff;
+  background: #007aff;
+  border: 1px solid #007aff;
+  border-radius: 8px;
+  box-shadow: 0 1px 2px rgba(0, 122, 255, 0.18);
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.primary-action-button:hover:not(:disabled) {
+  background: #006ee6;
+  border-color: #006ee6;
+}
+
+.primary-action-button:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(0, 122, 255, 0.18);
+}
+
+.textarea {
+  min-height: 92px;
+}
+
+.check-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+
+.check-row label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #3a3a3c;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.segmented {
+  height: 32px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2px;
+  padding: 2px;
+  border-radius: 10px;
+  background: rgba(232, 234, 238, 0.72);
+  border: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+.segmented button {
+  border: 0;
+  border-radius: 8px;
+  color: #6e6e73;
+  background: transparent;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.segmented button.selected {
+  color: #1d1d1f;
+  background: rgba(255, 255, 255, 0.96);
+  box-shadow:
+    0 1px 2px rgba(0, 0, 0, 0.08),
+    0 1px 0 rgba(255, 255, 255, 0.9) inset;
+}
+
+.segmented button:hover:not(:disabled):not(.selected) {
+  color: #1d1d1f;
+  background: rgba(255, 255, 255, 0.54);
+}
+
+.segmented button:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(0, 122, 255, 0.18);
+}
+
+.segmented button:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+
+
+.segmented button.danger {
+  color: #ff3b30;
+}
